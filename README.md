@@ -2,7 +2,7 @@
 
 **Junior Cybersecurity Analyst | SOC · AppSec · Vulnerability Management**
 
-Information Security Intern at Leonisa and Systems Engineering student at Universidad Nacional de Colombia. I support incident investigations, validate vulnerabilities, and track them until they're closed.
+Information Security Intern at Leonisa. I completed all coursework and my internship requirement for the Systems and Computer Engineering degree at Universidad Nacional de Colombia (graduation: March 2027). I support incident investigations, validate vulnerabilities, and track them until they're closed.
 
 📍 Medellín, Colombia · 🗣️ Spanish (native), English (C1)
 
