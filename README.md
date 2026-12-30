@@ -1,65 +1,27 @@
-# Hola 👋, soy Andrés
+# Hi, I'm Andrés 👋
 
-🎓 Estudiante de Ingeniería de Sistemas
+**Junior Cybersecurity Analyst | SOC · AppSec · Vulnerability Management**
 
-🔐 Interesado en Ciberseguridad, Redes y Cloud Security
+Information Security Intern at Leonisa and Systems Engineering student at Universidad Nacional de Colombia. I support incident investigations, validate vulnerabilities, and track them until they're closed.
 
-💻 Actualmente aprendiendo:
-- Python
-- HTML, CSS y JavaScript
-- Redes (CCNA)
+📍 Medellín, Colombia · 🗣️ Spanish (native), English (C1)
 
-🎯 Objetivos para 2026:
-- Conseguir mi primer rol en ciberseguridad
-- Obtener SC-200
+## 🛠️ Tools
 
----
+- **Security:** Cortex XDR · Microsoft Sentinel · Elastic Stack · Burp Suite · Nmap · Kali Linux
+- **Cloud & networking:** AWS · TCP/IP · Wireshark · Cisco Packet Tracer
+- **Scripting:** Python · Bash · PowerShell · SQL · Git
 
-## 🚀 Tecnologías y Herramientas
+## 🏆 Certifications
 
-<p align="left">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-<img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
-<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-</p>
-
----
-
-## 🏆 Certificaciones
-
+- Microsoft Security Operations Analyst Associate (SC-200)
 - AWS Certified Cloud Practitioner
-- Microsoft SC-200
 
----
+## 🎯 2027
 
-## 📂 Proyectos Destacados
+- Join a SOC or AppSec team
+- Earn the eJPT
 
-### 📋 Task Manager
-Aplicación full-stack desarrollada con React, Node.js, Express y PostgreSQL.
+## 📫 Contact
 
-**Características:**
-- Autenticación JWT
-- API REST
-- Tablero Kanban
-- Gestión de tareas
-
-### 🐍 Automatización y Análisis de Logs
-Proyecto en Python para automatizar el procesamiento de logs y generar reportes.
-
-**Características:**
-- Análisis de logs
-- Automatización de tareas
-- Generación de reportes
-- Programación de ejecuciones
----
-
-## 📫 Contacto
-
-- LinkedIn: https://www.linkedin.com/in/andres-herrera-co/
-- Email: andreshc2605@gmail.com
+[LinkedIn](https://www.linkedin.com/in/andres-herrera-co/) · andreshc2605@gmail.com
