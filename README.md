@@ -19,8 +19,8 @@ Information Security Intern at Leonisa. I completed all coursework and my intern
 
 ## 🎯 2027
 
-- Join a SOC or AppSec team
-- Earn the eJPT
+- eJPT (Junior Penetration Tester)
+- AWS Certified Solutions Architect – Associate
 
 ## 📫 Contact
 
